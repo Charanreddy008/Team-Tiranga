@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TEAM TIRANGA Youth Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f9fa;
+        }
+        .container {
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 22px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(44,62,80,.2);
+        }
+        h2 {
+            color: #168a45; /* Green from Tiranga */
+            text-align: center;
+        }
+        label {
+            display: block;
+            margin: 12px 0 5px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 2px 0 15px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            background: linear-gradient(90deg, #fa8307 0%, #ffffff 50%, #168a45 100%); /* Tiranga colors */
+            color: #222;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background: linear-gradient(90deg, #168a45 0%, #ffffff 50%, #fa8307 100%);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>TEAM TIRANGA Youth Registration Form</h2>
+        <form action="#" method="post">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="age">Age *</label>
+            <input type="number" id="age" name="age" min="13" max="35" required>
+
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone *</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required placeholder="10-digit number">
+
+            <label for="gender">Gender *</label>
+            <select id="gender" name="gender" required>
+                <option value="">Select...</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="2"></textarea>
+
+            <input type="submit" value="Register">
+        </form>
+    </div>
+</body>
+</html>
